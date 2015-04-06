@@ -1,2 +1,0 @@
-The simulation is supposed to be launched from the command line as following:
-simulif.exe -t simulation_time -s points_to_skip -n initial_state mu sigma reset_level spike_level threshold [-f cos Amplitude Omega Phase] [-k weight neuron_number [-k ...]] [-n ... [-f ...] [-k ... [-k ...]].
